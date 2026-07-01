@@ -1,0 +1,15 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="MHADA Suite">
+
+	<test name="Login Test">
+
+		<classes>
+
+			<class name="testClasses.loginFlowTestClass" />
+			<class name="testClasses.AddingBlogTestClass" />
+		</classes>
+
+	</test>
+
+</suite>
