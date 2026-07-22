@@ -1,8 +1,8 @@
-package testClasses;
+package sideNavigationTestClass;
 
 import org.testng.annotations.Test;
 
-import MHADA_POM.ProfileEditUpdatePOM;
+import MHADA_SideNavigation_POM.ProfileEditUpdatePOM;
 
 public class ProfileEditUpdateTestClass extends LoginFlowTestClass {
 

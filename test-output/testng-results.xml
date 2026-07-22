@@ -20,67 +20,43 @@
       <![CDATA[Verify Mobile Number]]>
     </line>
     <line>
-      <![CDATA[Clicking On Profile]]>
+      <![CDATA[Clicking On MHADA Service]]>
     </line>
     <line>
-      <![CDATA[Selecting My Blog Option From Side navigation ]]>
+      <![CDATA[Clicking On Right To Service]]>
     </line>
     <line>
-      <![CDATA[Clicking On New Blog]]>
+      <![CDATA[Clicking On Right To Service Inside RTS ]]>
     </line>
     <line>
-      <![CDATA[Clicking On Select Category]]>
+      <![CDATA[Scrolled to Bottom]]>
     </line>
     <line>
-      <![CDATA[Selecting Housing Category]]>
+      <![CDATA[Navigated Back]]>
     </line>
     <line>
-      <![CDATA[Adding Blog Title in English ]]>
+      <![CDATA[Clicking On Side Navigation Profile]]>
     </line>
     <line>
-      <![CDATA[Adding Blog Title In Marathi]]>
-    </line>
-    <line>
-      <![CDATA[Adding Blog Description in Marathi]]>
-    </line>
-    <line>
-      <![CDATA[Adding Blog Description In Marathi ]]>
-    </line>
-    <line>
-      <![CDATA[Adding Blog Content English]]>
-    </line>
-    <line>
-      <![CDATA[Adding Blog Content Marathi]]>
-    </line>
-    <line>
-      <![CDATA[Clicking On Calandar]]>
-    </line>
-    <line>
-      <![CDATA[Selecting Date]]>
-    </line>
-    <line>
-      <![CDATA[Uploading Image For Blog]]>
-    </line>
-    <line>
-      <![CDATA[Clicking On Submit Button]]>
+      <![CDATA[Clicking On Side Navigation => Logout ]]>
     </line>
     <line>
       <![CDATA[Chrome Browser Closing]]>
     </line>
   </reporter-output>
-  <suite started-at="2026-06-23T17:25:32 IST" name="Default suite" finished-at="2026-06-23T17:26:57 IST" duration-ms="84945">
+  <suite started-at="2026-07-22T10:54:44 IST" name="Default suite" finished-at="2026-07-22T10:55:37 IST" duration-ms="53223">
     <groups>
     </groups>
-    <test started-at="2026-06-23T17:25:32 IST" name="Default test" finished-at="2026-06-23T17:26:57 IST" duration-ms="84945">
-      <class name="testClasses.AddingBlogTestClass">
-        <test-method is-config="true" signature="setup()[pri:0, instance:testClasses.AddingBlogTestClass@77c2494c]" started-at="2026-06-23T17:25:28 IST" name="setup" finished-at="2026-06-23T17:25:32 IST" duration-ms="3616" status="PASS">
+    <test started-at="2026-07-22T10:54:44 IST" name="Default test" finished-at="2026-07-22T10:55:37 IST" duration-ms="53223">
+      <class name="mhadaServicesTestClass.RTSServiceTestClass">
+        <test-method is-config="true" signature="setup()[pri:0, instance:mhadaServicesTestClass.RTSServiceTestClass@3eb25e1a]" started-at="2026-07-22T10:54:37 IST" name="setup" finished-at="2026-07-22T10:54:44 IST" duration-ms="6504" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[Chrome Browser Launching]]>
             </line>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method is-config="true" signature="loginApplication()[pri:0, instance:testClasses.AddingBlogTestClass@77c2494c]" started-at="2026-06-23T17:25:32 IST" name="loginApplication" finished-at="2026-06-23T17:25:56 IST" duration-ms="23676" status="PASS">
+        <test-method is-config="true" signature="loginApplication()[pri:0, instance:mhadaServicesTestClass.RTSServiceTestClass@3eb25e1a]" started-at="2026-07-22T10:54:44 IST" name="loginApplication" finished-at="2026-07-22T10:55:07 IST" duration-ms="23299" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[Clicking On Citizen Login]]>
@@ -99,67 +75,43 @@
             </line>
           </reporter-output>
         </test-method> <!-- loginApplication -->
-        <test-method is-config="true" signature="loginin()[pri:0, instance:testClasses.AddingBlogTestClass@77c2494c]" started-at="2026-06-23T17:25:56 IST" name="loginin" finished-at="2026-06-23T17:26:03 IST" duration-ms="7009" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- loginin -->
-        <test-method signature="addingBlog()[pri:0, instance:testClasses.AddingBlogTestClass@77c2494c]" started-at="2026-06-23T17:26:03 IST" name="addingBlog" finished-at="2026-06-23T17:26:57 IST" duration-ms="53850" status="PASS">
+        <test-method signature="rtsServiceTC()[pri:0, instance:mhadaServicesTestClass.RTSServiceTestClass@3eb25e1a]" started-at="2026-07-22T10:55:07 IST" name="rtsServiceTC" finished-at="2026-07-22T10:55:30 IST" duration-ms="22857" status="PASS">
           <reporter-output>
             <line>
-              <![CDATA[Clicking On Profile]]>
+              <![CDATA[Clicking On MHADA Service]]>
             </line>
             <line>
-              <![CDATA[Selecting My Blog Option From Side navigation ]]>
+              <![CDATA[Clicking On Right To Service]]>
             </line>
             <line>
-              <![CDATA[Clicking On New Blog]]>
+              <![CDATA[Clicking On Right To Service Inside RTS ]]>
             </line>
             <line>
-              <![CDATA[Clicking On Select Category]]>
+              <![CDATA[Scrolled to Bottom]]>
             </line>
             <line>
-              <![CDATA[Selecting Housing Category]]>
-            </line>
-            <line>
-              <![CDATA[Adding Blog Title in English ]]>
-            </line>
-            <line>
-              <![CDATA[Adding Blog Title In Marathi]]>
-            </line>
-            <line>
-              <![CDATA[Adding Blog Description in Marathi]]>
-            </line>
-            <line>
-              <![CDATA[Adding Blog Description In Marathi ]]>
-            </line>
-            <line>
-              <![CDATA[Adding Blog Content English]]>
-            </line>
-            <line>
-              <![CDATA[Adding Blog Content Marathi]]>
-            </line>
-            <line>
-              <![CDATA[Clicking On Calandar]]>
-            </line>
-            <line>
-              <![CDATA[Selecting Date]]>
-            </line>
-            <line>
-              <![CDATA[Uploading Image For Blog]]>
-            </line>
-            <line>
-              <![CDATA[Clicking On Submit Button]]>
+              <![CDATA[Navigated Back]]>
             </line>
           </reporter-output>
-        </test-method> <!-- addingBlog -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:testClasses.AddingBlogTestClass@77c2494c]" started-at="2026-06-23T17:26:57 IST" name="tearDown" finished-at="2026-06-23T17:26:58 IST" duration-ms="615" status="PASS">
+        </test-method> <!-- rtsServiceTC -->
+        <test-method is-config="true" signature="logoutApplication()[pri:0, instance:mhadaServicesTestClass.RTSServiceTestClass@3eb25e1a]" started-at="2026-07-22T10:55:30 IST" name="logoutApplication" finished-at="2026-07-22T10:55:37 IST" duration-ms="6987" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Clicking On Side Navigation Profile]]>
+            </line>
+            <line>
+              <![CDATA[Clicking On Side Navigation => Logout ]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- logoutApplication -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:mhadaServicesTestClass.RTSServiceTestClass@3eb25e1a]" started-at="2026-07-22T10:55:37 IST" name="tearDown" finished-at="2026-07-22T10:55:38 IST" duration-ms="754" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[Chrome Browser Closing]]>
             </line>
           </reporter-output>
         </test-method> <!-- tearDown -->
-      </class> <!-- testClasses.AddingBlogTestClass -->
+      </class> <!-- mhadaServicesTestClass.RTSServiceTestClass -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>

@@ -1,9 +1,9 @@
-package testClasses;
+package sideNavigationTestClass;
 
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
 
-import MHADA_POM.AddBlogPOM;
+import MHADA_SideNavigation_POM.AddBlogPOM;
 
 public class AddingBlogTestClass extends LoginFlowTestClass {
 

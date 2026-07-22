@@ -1,8 +1,8 @@
-package testClasses;
+package sideNavigationTestClass;
 
 import org.testng.annotations.Test;
 
-import MHADA_POM.WebinarPOM;
+import MHADA_SideNavigation_POM.WebinarPOM;
 
 public class WebinarTestClass extends LoginFlowTestClass {
 

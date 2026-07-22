@@ -1,8 +1,8 @@
-package testClasses;
+package sideNavigationTestClass;
 
 import org.testng.annotations.Test;
 
-import MHADA_POM.AddForumPOM;
+import MHADA_SideNavigation_POM.AddForumPOM;
 
 public class AddingForumTestClass extends LoginFlowTestClass {
 

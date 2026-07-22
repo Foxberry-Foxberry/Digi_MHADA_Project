@@ -3,14 +3,15 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="testClasses.BlogAddToFavTestClass">
+      <class name="mhadaServicesTestClass.RTSServiceTestClass">
         <methods>
-          <include name="addBlogFav_TC"/>
-          <include name="loginApplication"/>
+          <include name="rtsServiceTC"/>
           <include name="tearDown"/>
+          <include name="loginApplication"/>
+          <include name="logoutApplication"/>
           <include name="setup"/>
         </methods>
-      </class> <!-- testClasses.BlogAddToFavTestClass -->
+      </class> <!-- mhadaServicesTestClass.RTSServiceTestClass -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

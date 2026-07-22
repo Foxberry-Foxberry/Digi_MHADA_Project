@@ -1,8 +1,8 @@
-package testClasses;
+package sideNavigationTestClass;
 
 import org.testng.annotations.Test;
 
-import MHADA_POM.ProjectsPOM;
+import MHADA_SideNavigation_POM.ProjectsPOM;
 
 public class ProjectTestClass extends LoginFlowTestClass {
 

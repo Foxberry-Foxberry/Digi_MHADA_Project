@@ -1,7 +1,7 @@
-package testClasses;
+package sideNavigationTestClass;
 import org.testng.annotations.Test;
 
-import MHADA_POM.BlogAddToFavPOM;
+import MHADA_SideNavigation_POM.BlogAddToFavPOM;
 
 public class BlogAddToFavTestClass extends LoginFlowTestClass {
 

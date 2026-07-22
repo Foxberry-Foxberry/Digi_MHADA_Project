@@ -1,4 +1,4 @@
-package MHADA_POM;
+package MHADA_SideNavigation_POM;
 
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
@@ -8,47 +8,39 @@ import org.testng.Reporter;
 
 import utilities.WaitUtility;
 
-public class WebinarPOM {
+public class LogoutPOM {
 
 	WebDriver driver;
 	WaitUtility waitUtil;
 
 	// Variable
+
 	@FindBy(xpath = "//div[@class='profile ng-star-inserted']")
 	private WebElement profile;
-	@FindBy(xpath = "//span[normalize-space()='Webinar']")
-	private WebElement webinarOption;
+
+	@FindBy(xpath = "//span[normalize-space()='Logout']")
+	private WebElement logout;
 
 	// Constructor
-	public WebinarPOM(WebDriver driver) {
 
+	public LogoutPOM(WebDriver driver) {
 		this.driver = driver;
 
 		PageFactory.initElements(driver, this);
 
 		waitUtil = new WaitUtility(driver);
-
 	}
 
 	// Methods
 	public void clickOnProfile() {
 		waitUtil.waitForElement(profile);
-
 		profile.click();
-		Reporter.log("Clicking On Profile", true);
+		Reporter.log("Clicking On Side Navigation Profile", true);
 	}
 
-	public void clickOnWebinar() {
-		waitUtil.waitForElement(webinarOption);
-		webinarOption.click();
-		Reporter.log("Clicking On Webinar From Side Navigation ", true);
-
+	public void clickOnLogout() {
+		waitUtil.waitForElement(logout);
+		logout.click();
+		Reporter.log("Clicking On Side Navigation => Logout ", true);
 	}
-
-	public void scrollSlowlyTillEndOfPage() throws InterruptedException {
-		waitUtil.scrollSlowlyTillEndOfPage();
-		Reporter.log("Scrolling Page Till End of page", true);
-
-	}
-
 }

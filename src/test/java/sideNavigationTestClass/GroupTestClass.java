@@ -1,9 +1,9 @@
-package testClasses;
+package sideNavigationTestClass;
 
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
 
-import MHADA_POM.GroupsPOM;
+import MHADA_SideNavigation_POM.GroupsPOM;
 
 public class GroupTestClass extends LoginFlowTestClass {
 
@@ -18,7 +18,7 @@ public class GroupTestClass extends LoginFlowTestClass {
     @Test
     public void groupsTC() throws InterruptedException {
 
-        // Login नंतर page load
+       
         Thread.sleep(5000);
 
         groupPom.clickOnProfile();

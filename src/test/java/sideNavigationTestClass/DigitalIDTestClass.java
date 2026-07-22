@@ -1,8 +1,8 @@
-package testClasses;
+package sideNavigationTestClass;
 
 import org.testng.annotations.Test;
 
-import MHADA_POM.DigitalIDPOM;
+import MHADA_SideNavigation_POM.DigitalIDPOM;
 
 public class DigitalIDTestClass extends LoginFlowTestClass {
 

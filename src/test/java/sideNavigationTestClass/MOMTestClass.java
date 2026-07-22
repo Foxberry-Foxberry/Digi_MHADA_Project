@@ -1,8 +1,8 @@
-package testClasses;
+package sideNavigationTestClass;
 
 import org.testng.annotations.Test;
 
-import MHADA_POM.MOM_POM;
+import MHADA_SideNavigation_POM.MOM_POM;
 
 public class MOMTestClass extends LoginFlowTestClass {
 	MOM_POM momPom;

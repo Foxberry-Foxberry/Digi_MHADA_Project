@@ -1,4 +1,4 @@
-package MHADA_POM;
+package MHADA_SideNavigation_POM;
 
 import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
