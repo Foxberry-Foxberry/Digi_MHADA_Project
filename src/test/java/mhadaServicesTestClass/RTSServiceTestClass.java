@@ -22,6 +22,18 @@ public class RTSServiceTestClass extends LoginFlowTestClass {
 		Thread.sleep(2000);
 		rtsPOM.navigateBack();
 		Thread.sleep(2000);
+		rtsPOM.clickOnApplicationTrackibng();
+		Thread.sleep(2000);
+		rtsPOM.enterApplicationTrackingNumber("100121220002102");
+		Thread.sleep(2000);
+		rtsPOM.clickingOnSearchBtn();
+		Thread.sleep(2000);
+		rtsPOM.clickingOnClosePopup();
+		Thread.sleep(2000);
+		rtsPOM.navigateBack();
+		Thread.sleep(2000);
+		rtsPOM.navigateBack();
+		Thread.sleep(2000);
 
 	}
 }

@@ -29,7 +29,7 @@ public class LoginFlowTestClass extends BaseClass {
 
 		login.clickVerifyButton();
 
-		// OTP fields load होण्यासाठी
+	
 		Thread.sleep(5000);
 
 		login.enterOTP("9999");
@@ -38,7 +38,7 @@ public class LoginFlowTestClass extends BaseClass {
 
 		login.verifyOTP();
 
-		Thread.sleep(5000);
+		Thread.sleep(7000);
 
 		System.out.println("Login Successful");
 	}

@@ -6,7 +6,6 @@ import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 import org.testng.Reporter;
-
 import utilities.WaitUtility;
 
 public class RightToServicePOM {
@@ -36,6 +35,8 @@ public class RightToServicePOM {
 
 	@FindBy(xpath = "//button[@class='search-btn']")
 	private WebElement searchBtn;
+	
+	@FindBy(xpath = "//button[@class='close-btn']") private WebElement closeBtn;
 
 	// Constructor
 	public RightToServicePOM(WebDriver driver) {
@@ -110,5 +111,11 @@ public class RightToServicePOM {
 		waitUtil.waitForElement(searchBtn);
 		searchBtn.click();
 		Reporter.log("Clicking On Search Button  ", true);
+	}
+	
+	public void clickingOnClosePopup() {
+		waitUtil.waitForElement(closeBtn);
+		closeBtn.click();
+		Reporter.log("Clicking On Closed Button  ", true);
 	}
 }
